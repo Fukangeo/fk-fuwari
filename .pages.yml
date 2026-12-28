@@ -49,7 +49,9 @@ content:
     exclude: [README.md]
     # 新建文章时的默认文件名。
     # 中文标题会被 slug 成空（会变成 2026-11-21-.md），所以默认只用日期+时分保证不撞车，
-    # 创建时请把文件名手动改成英文或拼音，URL 会好看很多。
+    # 创建时可以把文件名手动改成英文或拼音，URL 会好看很多。
+    # ⚠️ Pages CMS 3 不会自动补扩展名：手动改文件名时必须保留 .md 后缀（例如 shuzishidao.md）。
+    # 只写 shuzishidao 会被服务端拒绝：400 Entry extension does not match its content schema。
     filename:
       template: "{year}-{month}-{day}-{hour}{minute}.md"
       field: create
