@@ -1,6 +1,6 @@
 # 付康FK
 
-> 记录生活与技术的个人博客 —— https://fk-fuwari.vercel.app/
+> 记录生活与技术的个人博客 —— https://www.fukang0414.cn/
 
 基于 [Astro](https://astro.build/) + [Fuwari](https://github.com/saicaca/fuwari) 主题，用 [Pages CMS](https://pagescms.org) 在浏览器里写作，托管在 Vercel。
 

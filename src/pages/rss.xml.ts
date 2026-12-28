@@ -23,7 +23,7 @@ export async function GET(context: APIContext) {
 	return rss({
 		title: siteConfig.title,
 		description: siteConfig.subtitle || "No description",
-		site: context.site ?? "https://fuwari.vercel.app",
+		site: context.site ?? "https://www.fukang0414.cn",
 		items: blog.map((post) => {
 			// 加密文章：正文不能出现在 RSS 里，否则等于把明文发出去了
 			const isEncrypted = isPostEncrypted(post.data);
